@@ -27,3 +27,10 @@ To run the tests for the project, run the following command:
 ```bash
 npm test
 ```
+
+## Sources
+
+* https://www.w3schools.com/css/css_navbar.asp
+* https://www.w3schools.com/howto/howto_js_navbar_sticky.asp
+* https://www.w3schools.com/cssref/css3_pr_justify-content.php
+* 
